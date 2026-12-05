@@ -52,8 +52,8 @@ export default function Footer() {
             Services
           </h3>
 
-          <ul className="m-0 flex list-none flex-col gap-3 p-0">
-            <li>
+          <ul className="m-0 flex list-none  text-brand-white flex-col gap-3 p-0">
+            <li >
               <Link href="#recruitment" className="footer-link">
                 Recruitment Solutions
               </Link>
@@ -82,7 +82,7 @@ export default function Footer() {
             Company
           </h3>
 
-          <ul className="m-0 flex list-none flex-col gap-3 p-0">
+          <ul className="m-0  text-brand-white flex list-none flex-col gap-3 p-0">
             <li><Link href="#home" className="footer-link">Home</Link></li>
             <li><Link href="#about" className="footer-link">About Us</Link></li>
             <li><Link href="#services" className="footer-link">Services</Link></li>
@@ -117,7 +117,10 @@ export default function Footer() {
 
           <Link
             href="#contact"
-            className="mt-6 inline-block w-fit rounded-full border border-brand-green px-[18px] py-[9px] text-[15px] text-brand-green no-underline transition-colors hover:bg-brand-green/10 focus-visible:outline-2 focus-visible:outline-brand-green focus-visible:outline-offset-[3px]"
+            className="mt-6  text-brand-white  inline-block w-fit rounded-full 
+            border border-brand-green px-[18px] py-[9px] text-[15px] text-brand-green
+             no-underline transition-colors hover:bg-brand-green/10 focus-visible:outline-2
+              focus-visible:outline-brand-green focus-visible:outline-offset-[3px]"
           >
             Contact us
           </Link>
@@ -126,7 +129,7 @@ export default function Footer() {
 
       {/* Bottom Footer */}
       <div className="border-t border-border-dark">
-        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-6 text-sm text-text-muted min-[961px]:px-8">
+        <div className="mx-auto flex max-w-[1440px]  text-brand-white flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-6 text-sm text-text-muted min-[961px]:px-8">
 
           <p className="m-0">
             © 2026 Musubi Consulting. All rights reserved.
@@ -149,7 +152,7 @@ export default function Footer() {
           </div>
 
           {/* Trademark Disclaimer */}
-          <p className="m-0 basis-full text-[13px] leading-[1.5]">
+          <p className="m-0 basis-full text-[13px]  text-brand-white leading-[1.5]">
             Amazon, eBay and Shopify are trademarks of their respective owners
             and are named only as examples.
           </p>
