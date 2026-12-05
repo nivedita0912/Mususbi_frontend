@@ -10,7 +10,7 @@ export default function Header() {
 
   const servicesRef = useRef<HTMLDivElement>(null);
 
-  // Close dropdown on outside click and Escape
+  
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (
