@@ -50,8 +50,10 @@ export default function Header() {
       <div className="mx-auto flex h-[66px] max-w-[1440px] items-center justify-between px-5 min-[901px]:px-8">
 
         {/* Logo */}
+
+
         <Link
-          href="#home"
+          href="/"
           onClick={closeMenus}
           className="font-serif text-[25px] font-bold tracking-[0.2px] text-white no-underline"
         >
@@ -99,11 +101,11 @@ export default function Header() {
             min-[901px]:p-0
           `}
         >
-          <Link href="#home" onClick={closeMenus} className={navLink}>
+          <Link href="/" onClick={closeMenus} className={navLink}>
             Home
           </Link>
 
-          <Link href="#about" onClick={closeMenus} className={navLink}>
+          <Link href="/about" onClick={closeMenus} className={navLink}>
             About
           </Link>
 
@@ -149,11 +151,12 @@ export default function Header() {
                 min-[901px]:p-2
                 min-[901px]:shadow-[0_12px_30px_rgba(0,0,0,0.45)]
               `}
-            >
+            > 
               {[
-                { label: "Strategy", href: "#strategy" },
-                { label: "Operations", href: "#operations" },
-                { label: "Technology", href: "#technology" },
+                { label: "Recruitment Solutions", href: "/solutions/recruitment-solutions" },
+                { label: "Customer Support", href: "/solutions/customer-support" },
+                { label: "E-Comerce Operations", href: "/solutions/e-comm-operataion" },
+                { label: "Language Services", href: "/solutions/language-service" }
               ].map((item) => (
                 <Link
                   key={item.label}
@@ -168,7 +171,7 @@ export default function Header() {
           </div>
 
           <Link
-            href="#industries"
+            href="/industries"
             onClick={closeMenus}
             className={navLink}
           >
@@ -176,7 +179,7 @@ export default function Header() {
           </Link>
 
           <Link
-            href="#articles"
+            href="/articles"
             onClick={closeMenus}
             className={navLink}
           >
@@ -185,7 +188,7 @@ export default function Header() {
 
           {/* Contact Button */}
           <Link
-            href="#contact"
+            href="/contact"
             onClick={closeMenus}
             className="mt-3 flex items-center justify-center rounded-full border border-[#12c25e] px-4 py-[9px] text-[15px] text-[#12c25e] no-underline transition-colors hover:bg-[rgba(18,194,94,0.12)] min-[901px]:ml-[6px] min-[901px]:mt-0"
           >

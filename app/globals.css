@@ -21,6 +21,16 @@
   --color-text-muted: #cdd5e6;
   --color-bg-menu: #0d1430;
   --color-border-dark: #131a30;
+
+  /* Musubi brand system (brief v2) */
+  --color-footer-bg: #050a18;
+  --color-surface: #0d1630;
+  --color-border-line: #1a2547;
+  --color-divider: #16203a;
+  --color-green-hover: #03a95c;
+  --color-nav-text: #c9d1e6;
+  --color-text-secondary: #9aa6c3;
+  --color-text-body: #b5bed4;
 }
 
 /* ================================
@@ -147,6 +157,13 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 4%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 4%) 1px, transparent 1px);
+  background-size: 72px 72px;
 }
 
 @layer base {

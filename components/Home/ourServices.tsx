@@ -38,7 +38,7 @@ const services: Service[] = [
 
 const Services: FC = () => {
   return (
-    <section id="services" className="bg-dark-blue">
+    <section id="services" className="bg-dark-blue m-10">
       <div className="mx-auto max-w-[1440px] px-6 py-10 sm:px-8">
         <h2 className="text-lg font-semibold text-brand-white">Our services</h2>
 
