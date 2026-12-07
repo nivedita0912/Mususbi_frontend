@@ -159,6 +159,18 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+
+@theme {
+  --color-page: #070D1F;
+  --color-card: #0D1630;
+  --color-line: #1A2547;
+  --color-brand: #04C26B;
+  --color-summary: #B5BED4;
+  --color-muted: #9AA6C3;
+  --color-body: #D5DCEC;
+  --color-ink: #04170D;
+}
+
 @utility bg-grid {
   background-image:
     linear-gradient(to right, rgb(255 255 255 / 4%) 1px, transparent 1px),
