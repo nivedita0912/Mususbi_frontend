@@ -126,7 +126,7 @@ export default function IndustriesPage() {
                         </p>
                         <div className="mt-7 flex flex-wrap gap-3">
                             <a
-                                href="#contact"
+                                href="/contact"
                                 className="inline-flex items-center justify-center rounded-full bg-[#04C26B] px-5 py-[11px] text-sm font-bold text-[#06170E] transition-colors hover:bg-[#03ad5f]"
                             >
                                 Talk to our team&nbsp; ↗

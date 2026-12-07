@@ -116,7 +116,7 @@ export default function Footer() {
           </ul>
 
           <Link
-            href="#contact"
+            href="/contact"
             className="mt-6  text-brand-white  inline-block w-fit rounded-full 
             border border-brand-green px-[18px] py-[9px] text-[15px] text-brand-green
              no-underline transition-colors hover:bg-brand-green/10 focus-visible:outline-2

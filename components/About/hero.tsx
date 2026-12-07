@@ -35,7 +35,7 @@ const Hero: FC = () => {
                     </div>
                     <div className="mt-8 flex flex-wrap gap-3">
                         <a
-                            href="#contact"
+                            href="/contact"
                             className="inline-flex items-center rounded-full bg-brand-green px-[22px] py-3 text-[15px] font-medium text-dark-blue transition-colors hover:bg-brand-green/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-green"
                         >
                             Talk to our team
